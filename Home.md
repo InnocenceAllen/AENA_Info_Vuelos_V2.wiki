@@ -17,20 +17,13 @@ En primer lugar deberíamos instalar las dependencias, indicadas en el archivo *
 A continuación podemos instalar el módulo, para lo cual, dentro de la carpeta del proyecto, ejecutaremos: 
 `pip install .` o alternativamente `python setup.py install`
 
-Una vez instalado nuestro módulo, podemos ejecutarlo con el comando `python info_vuelos/aena_scraper.py`
-
 En el código podemos encontrar 4 ficheros principales.
 
-* **Main.py:**  Fichero que dispone del clasificador bayesiano y funciones para realizar gráficas de retraso.
-* **classifier.py:** Fichero que dispone del clasificador realizado con la librería sklearn.
-* **infovuelos_preprocessing.py:** Fichero que dispone de un método para procesar el conjunto de datos
-* **stats.py:** Fichero que contiene el código para realizar el estudio gráfico. 
-
-
-
-
-
-
+* **infovuelos_preprocessing.py:** Módulo encargado del pre-procesamiento de los datos
+* **infovuelos_analysis.py:** Módulo  encargado de orquestar el análisis invocando métodos de otros módulos.
+* **main.py:**  Modulo independiente que implementa un clasificador bayesiano y funciones para realizar gráficas de retraso.
+* **classifier.py:** Módulo con funciones para crear, entrenar y evaluar múltiples clasificadores utilizando la librería **Sklearn**.
+* **stats.py:** Módulo independiente encargado del análisis estadístico y la generación de gráficas 
 
 Además el proyecto incluye las siguientes carpetas y archivos
 * **README.md** describe el proyecto centrándose en los datos capturados, su utilidad o la licencia bajo la cual se distribuyen
@@ -40,7 +33,9 @@ Además el proyecto incluye las siguientes carpetas y archivos
 * **flights.csv** colección de datos de ejemplo
 * Carpeta **images**: contiene imágenes utilizas en el README
 
-# Metodología
+Una vez instalado nuestro paquete, podemos ejecutarlo con el comando `python info_vuelos_analysis/infovuelos_analysis.py`
+
+También se pueden ejecutar de forma independiente main.py, stats.py e infovuelos_preprocessing
 
 
 
