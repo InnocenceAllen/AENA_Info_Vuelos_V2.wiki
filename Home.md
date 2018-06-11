@@ -21,8 +21,8 @@ Una vez instalado nuestro módulo, podemos ejecutarlo con el comando `python inf
 
 En el código podemos encontrar 4 ficheros principales.
 
-* **Main.py:**  Fichero que dispone del classificador bayesiano y funciones para realizar gráficas de retraso.
-* **classifier.py:** Fichero que dispone del classificador realizado con la libreria sklearn.
+* **Main.py:**  Fichero que dispone del clasificador bayesiano y funciones para realizar gráficas de retraso.
+* **classifier.py:** Fichero que dispone del clasificador realizado con la librería sklearn.
 * **infovuelos_preprocessing.py:** Fichero que dispone de un método para procesar el conjunto de datos
 * **stats.py:** Fichero que contiene el código para realizar el estudio gráfico. 
 
